@@ -52,24 +52,9 @@ void main() {
       status: TargetStatus.inProgress,
     );
     expect(towardSubTarget.goalConsecutiveCount, isNull);
+  });
 
-    expect(
-      () => Section.towardSubTarget(
-        id: 1,
-        stage: Stage(value: 2),
-        destinationSubTargetId: 10,
-        action: sampleAction(),
-        lowestStageReliefCount: 1,
-        status: TargetStatus.incomplete,
-      ),
-      throwsA(isA<DomainInvariantException>()),
-    );
-    expect(
-      () => finalSection.copyWith(
-        accumulatedMissCount: AccumulatedMissCount(value: 2),
-      ),
-      throwsA(isA<DomainInvariantException>()),
-    );
+  test('a section cannot carry both a destination and a goal', () {
     expect(
       () => Section(
         id: 1,
@@ -82,6 +67,44 @@ void main() {
         allowedMissCount: AllowedMissCount(),
         lowestStageReliefCount: 0,
         status: TargetStatus.inProgress,
+      ),
+      throwsA(isA<DomainInvariantException>()),
+    );
+  });
+
+  test('a closed higher stage keeps its relief count', () {
+    final Section closed = Section.towardSubTarget(
+      id: 1,
+      stage: Stage(value: 2),
+      destinationSubTargetId: 10,
+      action: sampleAction(),
+      lowestStageReliefCount: 1,
+      status: TargetStatus.incomplete,
+    );
+    expect(closed.stage.value, 2);
+    expect(closed.status, TargetStatus.incomplete);
+    expect(closed.lowestStageReliefCount, 1);
+  });
+
+  test('relief count on a section is zero or more', () {
+    expect(
+      () => Section.towardSubTarget(
+        id: 1,
+        stage: Stage(value: 1),
+        destinationSubTargetId: 10,
+        action: sampleAction(),
+        lowestStageReliefCount: -1,
+        status: TargetStatus.inProgress,
+      ),
+      throwsA(isA<DomainInvariantException>()),
+    );
+  });
+
+  test('accumulated misses stay within the allowance', () {
+    final Section finalSection = sampleFinalSection();
+    expect(
+      () => finalSection.copyWith(
+        accumulatedMissCount: AccumulatedMissCount(value: 2),
       ),
       throwsA(isA<DomainInvariantException>()),
     );
@@ -227,7 +250,7 @@ void main() {
     );
   });
 
-  test('current state and relief result reject inconsistent snapshots', () {
+  test('current state rejects an inconsistent snapshot', () {
     final CurrentState state = CurrentState(
       mainTargetId: 1,
       consecutiveCount: ConsecutiveCount(value: 2),
@@ -239,30 +262,78 @@ void main() {
       () => state.copyWith(mainTargetId: 0),
       throwsA(isA<DomainInvariantException>()),
     );
+  });
 
-    expect(
-      ReliefResult.lowerGoal(nextGoalConsecutiveCount: 6).kind,
-      ReliefKind.lowerGoal,
+  test('every relief kind can suggest a lower hurdle', () {
+    final ReliefResult loweredGoal = ReliefResult.lowerGoal(
+      nextGoalConsecutiveCount: 6,
+      suggestLowerHurdle: true,
     );
-    expect(
-      ReliefResult.lowerStage(nextStage: Stage(value: 1)).nextStage?.value,
-      1,
+    expect(loweredGoal.kind, ReliefKind.lowerGoal);
+    expect(loweredGoal.nextGoalConsecutiveCount, 6);
+    expect(loweredGoal.nextStage, isNull);
+    expect(loweredGoal.suggestLowerHurdle, isTrue);
+
+    final ReliefResult loweredStage = ReliefResult.lowerStage(
+      nextStage: Stage(value: 1),
+      suggestLowerHurdle: true,
     );
-    expect(
-      ReliefResult.continueSameAction(
-        suggestLowerHurdle: true,
-      ).suggestLowerHurdle,
-      isTrue,
+    expect(loweredStage.kind, ReliefKind.lowerStage);
+    expect(loweredStage.nextStage?.value, 1);
+    expect(loweredStage.nextGoalConsecutiveCount, isNull);
+    expect(loweredStage.suggestLowerHurdle, isTrue);
+
+    final ReliefResult continued = ReliefResult.continueSameAction(
+      suggestLowerHurdle: true,
     );
+    expect(continued.kind, ReliefKind.continueSameAction);
+    expect(continued.nextGoalConsecutiveCount, isNull);
+    expect(continued.nextStage, isNull);
+    expect(continued.suggestLowerHurdle, isTrue);
+  });
+
+  test('lowering a goal needs a positive next count and no stage', () {
     expect(
       () => ReliefResult.lowerGoal(nextGoalConsecutiveCount: 0),
       throwsA(isA<DomainInvariantException>()),
     );
     expect(
       () => ReliefResult(
+        kind: ReliefKind.lowerGoal,
+        nextGoalConsecutiveCount: 6,
+        nextStage: Stage(value: 1),
+      ),
+      throwsA(isA<DomainInvariantException>()),
+    );
+  });
+
+  test('lowering a stage needs the next stage and no goal', () {
+    expect(
+      () => ReliefResult(kind: ReliefKind.lowerStage),
+      throwsA(isA<DomainInvariantException>()),
+    );
+    expect(
+      () => ReliefResult(
         kind: ReliefKind.lowerStage,
         nextStage: Stage(value: 1),
-        suggestLowerHurdle: true,
+        nextGoalConsecutiveCount: 6,
+      ),
+      throwsA(isA<DomainInvariantException>()),
+    );
+  });
+
+  test('continuing the same action carries only the suggestion', () {
+    expect(
+      () => ReliefResult(
+        kind: ReliefKind.continueSameAction,
+        nextStage: Stage(value: 1),
+      ),
+      throwsA(isA<DomainInvariantException>()),
+    );
+    expect(
+      () => ReliefResult(
+        kind: ReliefKind.continueSameAction,
+        nextGoalConsecutiveCount: 6,
       ),
       throwsA(isA<DomainInvariantException>()),
     );
