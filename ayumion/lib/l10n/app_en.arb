@@ -1,0 +1,836 @@
+{
+  "@@locale": "en",
+  "appTitle": "Ayumion",
+  "@appTitle": {
+    "description": "Application title shown by the operating system."
+  },
+  "navHome": "Home",
+  "@navHome": {
+    "description": "Bottom navigation label for the main target list."
+  },
+  "navAction": "Action",
+  "@navAction": {
+    "description": "Bottom navigation label for the next action."
+  },
+  "navCalendar": "Calendar",
+  "@navCalendar": {
+    "description": "Bottom navigation label for the history calendar."
+  },
+  "homePlaceholder": "Your main targets will appear here.",
+  "@homePlaceholder": {
+    "description": "Empty home tab message before targets exist."
+  },
+  "actionPlaceholder": "Your next action will appear here.",
+  "@actionPlaceholder": {
+    "description": "Empty action tab message before an action is scheduled."
+  },
+  "calendarPlaceholder": "Your history will appear here.",
+  "@calendarPlaceholder": {
+    "description": "Empty calendar tab message before history exists."
+  },
+  "setupTitle": "Set up",
+  "setupLoading": "Loading",
+  "setupLoadFailed": "Could not open your goals.",
+  "setupRetry": "Try again",
+  "setupSaveFailed": "Could not save these goals.",
+  "setupStep": "Step {current} / {total}",
+  "@setupStep": {
+    "description": "Setup step indicator, for example Step 1 / 3.",
+    "placeholders": {
+      "current": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "setupMainHeading": "What do you want to become?",
+  "setupMainIntro": "Start by picturing who you want to become. You can change this along the way.",
+  "@setupMainIntro": {
+    "description": "Supporting line under the main target heading."
+  },
+  "setupVisionCardLabel": "Main target {number}",
+  "@setupVisionCardLabel": {
+    "description": "Label above one main target field.",
+    "placeholders": {
+      "number": {"type": "int"}
+    }
+  },
+  "setupVisionExample": "Example: Become someone who exercises every morning",
+  "@setupVisionExample": {
+    "description": "Example shown under a main target field."
+  },
+  "setupVisionConfirmed": "Confirmed",
+  "@setupVisionConfirmed": {
+    "description": "Status shown when a main target field has text."
+  },
+  "setupVisionAdvice": "Starting with one or two big goals works best. You can always break them into smaller steps.",
+  "@setupVisionAdvice": {
+    "description": "Gentle advice under the add-goal button."
+  },
+  "setupNextSubTarget": "Next: Sub targets",
+  "@setupNextSubTarget": {
+    "description": "Primary button on the main target step."
+  },
+  "setupVisionLabel": "Main target",
+  "setupVisionHint": "Become someone who exercises every morning",
+  "setupAddMainTarget": "Add a goal",
+  "setupRemove": "Remove",
+  "setupNext": "Next",
+  "setupVisionRequired": "Enter at least one goal.",
+  "setupSubHeading": "Break this into small steps",
+  "@setupSubHeading": {
+    "description": "Heading on the sub target step."
+  },
+  "setupSubIntro": "Start with the lowest hurdle. You can change the order anytime with the reorder icon.",
+  "@setupSubIntro": {
+    "description": "Supporting line under the sub target heading."
+  },
+  "setupSelectedMainTarget": "Selected main target",
+  "@setupSelectedMainTarget": {
+    "description": "Label on the menu that switches the main target being edited."
+  },
+  "setupTargetProgress": "Goal {current} of {total}",
+  "@setupTargetProgress": {
+    "description": "Which main target is being edited.",
+    "placeholders": {
+      "current": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "setupSubTargetLabel": "Sub target",
+  "setupSubTargetHint": "Exercise twice a week",
+  "setupSubTargetEmpty": "Add a small step, or choose set later.",
+  "setupGoalCount": "{count} times",
+  "@setupGoalCount": {
+    "description": "Goal streak shown on a sub target or action.",
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "setupGoalCountLabel": "Goal streak",
+  "setupAddSubTarget": "Add a sub target",
+  "setupNextAction": "Next: Action setup",
+  "@setupNextAction": {
+    "description": "Primary button on the sub target step."
+  },
+  "setupCurrentPosition": "Current step",
+  "@setupCurrentPosition": {
+    "description": "Badge on the first, lowest sub target."
+  },
+  "setupGoalStreak": "Goal streak: {count}",
+  "@setupGoalStreak": {
+    "description": "Collapsed sub target line for the streak goal.",
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "setupExpandSubTarget": "Expand",
+  "@setupExpandSubTarget": {
+    "description": "Tooltip for opening a sub target card."
+  },
+  "setupCollapseSubTarget": "Collapse",
+  "@setupCollapseSubTarget": {
+    "description": "Tooltip for closing a sub target card."
+  },
+  "setupSetLater": "Set later",
+  "setupReorder": "Drag to reorder",
+  "setupMoveUp": "Move up",
+  "setupMoveDown": "Move down",
+  "setupActionHeading": "The action you will take",
+  "setupActionIntro": "Decide when, where, and what you will do, so you can start without hesitation.",
+  "@setupActionIntro": {
+    "description": "Supporting line under the action heading."
+  },
+  "setupFinalStep": "Final step",
+  "@setupFinalStep": {
+    "description": "Label at the end of the setup progress header."
+  },
+  "setupSelectedSubTarget": "Selected sub target",
+  "@setupSelectedSubTarget": {
+    "description": "Label on the menu when the action belongs to a sub target."
+  },
+  "setupSectionProgress": "Section {current} of {total}",
+  "@setupSectionProgress": {
+    "description": "Which section's action is being edited.",
+    "placeholders": {
+      "current": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "setupToward": "Toward {name}",
+  "@setupToward": {
+    "description": "The sub target or main target this action moves toward.",
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "setupUnnamedSubTarget": "This step",
+  "setupContentLabel": "What to do",
+  "setupContentHint": "Walk for 10 minutes",
+  "setupStartDateLabel": "Start date",
+  "setupPlannedStartDateLabel": "Planned start date",
+  "@setupPlannedStartDateLabel": {
+    "description": "Start date label for an action after the first stage."
+  },
+  "setupPickDate": "Choose a date",
+  "setupPickTime": "Choose a time",
+  "setupConditionLabel": "Start condition type",
+  "setupConditionTime": "Set by time",
+  "setupConditionText": "Set in words",
+  "setupCompletionLabel": "Completion",
+  "setupCompletionSummary": "{text} ({time})",
+  "@setupCompletionSummary": {
+    "description": "Completion card when the action has both words and a finish time.",
+    "placeholders": {
+      "text": {"type": "String"},
+      "time": {"type": "String"}
+    }
+  },
+  "setupStartTimeLabel": "Start time",
+  "setupEndTimeLabel": "Finish time",
+  "setupStartTextLabel": "When to start",
+  "setupStartTextHint": "After breakfast",
+  "setupEndTextLabel": "When it is done",
+  "setupEndTextHint": "After walking for 10 minutes",
+  "setupPlaceLabel": "Place",
+  "setupPlaceHint": "Nearby",
+  "setupIntervalLabel": "Every N days",
+  "setupIntervalHelp": "1 means every day.",
+  "setupIntervalEvery": "Every {count} days",
+  "@setupIntervalEvery": {
+    "description": "How often the action repeats. 1 means every day.",
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "setupReminderLabel": "Reminder",
+  "setupReminderLead": "{count} min before",
+  "@setupReminderLead": {
+    "description": "Reminder lead time shown on the summary card.",
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "setupReminderOff": "Off",
+  "setupLeadMinutesLabel": "Minutes before the start",
+  "setupNotificationTimeLabel": "Reminder time",
+  "setupComplete": "Finish setup and start",
+  "setupKeepSchedule": "Keep this setting",
+  "@setupKeepSchedule": {
+    "description": "Accepts a time that overlaps another main target and continues."
+  },
+  "setupRequired": "This field is required.",
+  "setupTimeInvalid": "Use a time like 07:00.",
+  "setupDateInvalid": "Use a date like 2026-10-17.",
+  "setupNumberInvalid": "Enter a whole number of 1 or more.",
+  "setupLeadInvalid": "Enter 0 minutes or more.",
+  "setupTimeRangeInvalid": "The finish time cannot be the same as the start time.",
+  "setupOverlapTitle": "This time is close to another plan",
+  "setupOverlapBody": "\"{name} ({start}–{end})\" may overlap. A time with more room:",
+  "@setupOverlapBody": {
+    "description": "Explains which other main target action is close to this time.",
+    "placeholders": {
+      "name": {"type": "String"},
+      "start": {"type": "String"},
+      "end": {"type": "String"}
+    }
+  },
+  "setupCandidatesLabel": "Times that are free",
+  "setupCandidateButton": "Shift to {time}",
+  "@setupCandidateButton": {
+    "description": "Button that moves the action to a free start time.",
+    "placeholders": {
+      "time": {"type": "String"}
+    }
+  },
+  "homeGreetingMorning": "Good morning",
+  "@homeGreetingMorning": {
+    "description": "Home greeting between 5:00 and 11:59."
+  },
+  "homeGreetingAfternoon": "Good afternoon",
+  "@homeGreetingAfternoon": {
+    "description": "Home greeting between 12:00 and 17:59."
+  },
+  "homeGreetingEvening": "Good evening",
+  "@homeGreetingEvening": {
+    "description": "Home greeting from 18:00 through 4:59."
+  },
+  "homeUpcomingLabel": "Next action",
+  "@homeUpcomingLabel": {
+    "description": "Label on the small upcoming-action card."
+  },
+  "homeStreak": "{count} in a row",
+  "@homeStreak": {
+    "description": "Current consecutive completions on a main target card.",
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "homeStage": "Step {current} / {total}",
+  "@homeStage": {
+    "description": "Current section out of the sections on a main target.",
+    "placeholders": {
+      "current": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "homeRatio": "{numerator} / {denominator}",
+  "@homeRatio": {
+    "description": "Achievement ratio shown next to the circular progress.",
+    "placeholders": {
+      "numerator": {"type": "int"},
+      "denominator": {"type": "int"}
+    }
+  },
+  "homeOpenTarget": "Open {vision}",
+  "@homeOpenTarget": {
+    "description": "Semantic label for opening a main target.",
+    "placeholders": {
+      "vision": {"type": "String"}
+    }
+  },
+  "homeHeaderDate": "{month}/{day} ({weekday})",
+  "@homeHeaderDate": {
+    "description": "Date line above the home greeting.",
+    "placeholders": {
+      "month": {"type": "int"},
+      "day": {"type": "int"},
+      "weekday": {"type": "String"}
+    }
+  },
+  "homeUpcomingMorning": "This morning's action",
+  "@homeUpcomingMorning": {
+    "description": "Upcoming-action label from 5:00 through 11:59."
+  },
+  "homeUpcomingAfternoon": "Today's action",
+  "@homeUpcomingAfternoon": {
+    "description": "Upcoming-action label from 12:00 through 17:59."
+  },
+  "homeUpcomingEvening": "Tonight's action",
+  "@homeUpcomingEvening": {
+    "description": "Upcoming-action label from 18:00 through 4:59."
+  },
+  "homeUpcomingOpen": "Open",
+  "@homeUpcomingOpen": {
+    "description": "Button that opens the main target of the upcoming action."
+  },
+  "homeUpcomingSchedule": "Scheduled: {when}",
+  "@homeUpcomingSchedule": {
+    "description": "Scheduled clock or date on the upcoming-action card.",
+    "placeholders": {
+      "when": {"type": "String"}
+    }
+  },
+  "homeUpcomingScheduleRemaining": "Scheduled: {when} ({remaining})",
+  "@homeUpcomingScheduleRemaining": {
+    "description": "Scheduled time plus how long until it starts.",
+    "placeholders": {
+      "when": {"type": "String"},
+      "remaining": {"type": "String"}
+    }
+  },
+  "homeRemainingMinutes": "in {minutes} min",
+  "@homeRemainingMinutes": {
+    "description": "Minutes until an action that starts later today.",
+    "placeholders": {
+      "minutes": {"type": "int"}
+    }
+  },
+  "homeRemainingHours": "in {hours} hr",
+  "@homeRemainingHours": {
+    "description": "Whole hours until an action that starts later today.",
+    "placeholders": {
+      "hours": {"type": "int"}
+    }
+  },
+  "homeRemainingHoursMinutes": "in {hours} hr {minutes} min",
+  "@homeRemainingHoursMinutes": {
+    "description": "Hours and minutes until an action that starts later today.",
+    "placeholders": {
+      "hours": {"type": "int"},
+      "minutes": {"type": "int"}
+    }
+  },
+  "homeSectionTitle": "Main targets in progress",
+  "@homeSectionTitle": {
+    "description": "Heading above the main-target cards."
+  },
+  "homeGoalCount": "{count, plural, =1{1 goal} other{{count} goals}}",
+  "@homeGoalCount": {
+    "description": "How many main targets are on the home list.",
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "homeCurrentSubTarget": "Current sub target: {vision}",
+  "@homeCurrentSubTarget": {
+    "description": "The sub target the user is working on now.",
+    "placeholders": {
+      "vision": {"type": "String"}
+    }
+  },
+  "homeStreakChip": "Streak: {count} in a row",
+  "@homeStreakChip": {
+    "description": "Chip for the current consecutive completions.",
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "homeAchievementChip": "Progress: {numerator} / {denominator}",
+  "@homeAchievementChip": {
+    "description": "Chip for the achievement ratio.",
+    "placeholders": {
+      "numerator": {"type": "int"},
+      "denominator": {"type": "int"}
+    }
+  },
+  "homeDayAndTime": "{day} {time}",
+  "@homeDayAndTime": {
+    "description": "A relative day followed by a clock time.",
+    "placeholders": {
+      "day": {"type": "String"},
+      "time": {"type": "String"}
+    }
+  },
+  "homeNextAction": "Next: {when} \"{name}\"",
+  "@homeNextAction": {
+    "description": "Next action line on a main target card.",
+    "placeholders": {
+      "when": {"type": "String"},
+      "name": {"type": "String"}
+    }
+  },
+  "homeWhenToday": "Today",
+  "@homeWhenToday": {
+    "description": "Relative day when the next action is today."
+  },
+  "homeWhenTomorrow": "Tomorrow",
+  "@homeWhenTomorrow": {
+    "description": "Relative day when the next action is tomorrow."
+  },
+  "homePercent": "{percent}%",
+  "@homePercent": {
+    "description": "Achievement percent inside the home progress ring.",
+    "placeholders": {
+      "percent": {"type": "int"}
+    }
+  },
+  "detailCalendarTab": "Progress",
+  "@detailCalendarTab": {
+    "description": "Tab that shows the achievement calendar of one main target."
+  },
+  "detailSubTargetsTab": "Current status",
+  "@detailSubTargetsTab": {
+    "description": "Tab that lists the current step, earlier sub targets, and the main target."
+  },
+  "detailMainTargetStep": "Main target",
+  "@detailMainTargetStep": {
+    "description": "Label on the row that leads to the main target."
+  },
+  "detailNoActions": "No actions on this day.",
+  "@detailNoActions": {
+    "description": "Empty list under the calendar when the selected day has no actions."
+  },
+  "detailStatusIncomplete": "Not completed",
+  "detailStatusStarted": "Started",
+  "detailStatusCompleted": "Completed",
+  "detailSubTargetReached": "Reached",
+  "detailSubTargetActive": "In progress",
+  "detailSubTargetWaiting": "Not started yet",
+  "detailEmptySubTargets": "This goal has no sub targets.",
+  "@detailEmptySubTargets": {
+    "description": "Empty state when a main target goes straight to the final section."
+  },
+  "detailMissing": "This goal could not be found.",
+  "detailPreviousMonth": "Previous month",
+  "detailNextMonth": "Next month",
+  "actionUpNext": "Up next",
+  "@actionUpNext": {
+    "description": "Label above the action that is about to start."
+  },
+  "actionEdit": "Edit",
+  "@actionEdit": {
+    "description": "Button that opens the action definition editor."
+  },
+  "actionStartNow": "Start now",
+  "@actionStartNow": {
+    "description": "Primary button that starts the focused action."
+  },
+  "actionStreak": "{current} / {goal} in a row",
+  "@actionStreak": {
+    "description": "Current streak against the goal count.",
+    "placeholders": {
+      "current": {"type": "int"},
+      "goal": {"type": "int"}
+    }
+  },
+  "actionForVision": "Main target: {vision}",
+  "@actionForVision": {
+    "description": "The main target this action belongs to.",
+    "placeholders": {
+      "vision": {"type": "String"}
+    }
+  },
+  "actionStartCondition": "Start condition",
+  "actionCompletionCondition": "Done when",
+  "actionTimeAndText": "{time} ({text})",
+  "@actionTimeAndText": {
+    "description": "A condition that has both a clock time and words.",
+    "placeholders": {
+      "time": {"type": "String"},
+      "text": {"type": "String"}
+    }
+  },
+  "actionLaterHeading": "Coming up",
+  "@actionLaterHeading": {
+    "description": "Heading above actions after the focused one."
+  },
+  "actionPlanned": "Planned",
+  "@actionPlanned": {
+    "description": "Badge on an action that has not started."
+  },
+  "actionRunning": "In progress",
+  "@actionRunning": {
+    "description": "Label while an action has been started."
+  },
+  "actionStartedAt": "Started {time}",
+  "@actionStartedAt": {
+    "description": "Planned or actual start time while an action is in progress.",
+    "placeholders": {
+      "time": {"type": "String"}
+    }
+  },
+  "actionGoalDuration": "Goal: {duration}",
+  "@actionGoalDuration": {
+    "description": "Planned length shown inside the elapsed timer.",
+    "placeholders": {
+      "duration": {"type": "String"}
+    }
+  },
+  "actionComplete": "Complete",
+  "@actionComplete": {
+    "description": "Primary button that records the action as done."
+  },
+  "actionInterrupt": "Pause and do this later",
+  "@actionInterrupt": {
+    "description": "Text button that returns a started action to not started."
+  },
+  "actionReturnsHome": "When you complete this, you return to Home.",
+  "@actionReturnsHome": {
+    "description": "Caption under the complete button."
+  },
+  "actionEditTitle": "Edit this action",
+  "actionSave": "Save",
+  "actionCommandFailed": "Could not update this action.",
+  "actionTimerPause": "Pause",
+  "@actionTimerPause": {
+    "description": "Button that freezes the running timer without ending the action."
+  },
+  "actionTimerResume": "Resume",
+  "@actionTimerResume": {
+    "description": "Button that continues the running timer from where it was frozen."
+  },
+  "calendarHistoryTitle": "History calendar",
+  "@calendarHistoryTitle": {
+    "description": "Title above the month on the history calendar."
+  },
+  "calendarDaySummary": "{completed} of {scheduled} completed",
+  "@calendarDaySummary": {
+    "description": "How many actions on the selected day are completed.",
+    "placeholders": {
+      "completed": {"type": "int"},
+      "scheduled": {"type": "int"}
+    }
+  },
+  "calendarLegendComplete": "All completed",
+  "@calendarLegendComplete": {
+    "description": "Legend for a day whose actions are all completed."
+  },
+  "calendarLegendPartial": "Partly completed",
+  "@calendarLegendPartial": {
+    "description": "Legend for a day with some actions completed."
+  },
+  "calendarLegendNone": "Nothing scheduled",
+  "@calendarLegendNone": {
+    "description": "Legend for a day with no actions."
+  },
+  "calendarPlannedAt": "Planned {when}",
+  "@calendarPlannedAt": {
+    "description": "Start time or words for an action that is not completed.",
+    "placeholders": {
+      "when": {"type": "String"}
+    }
+  },
+  "calendarDoneAt": "{when} done",
+  "@calendarDoneAt": {
+    "description": "Start time or words for a completed action.",
+    "placeholders": {
+      "when": {"type": "String"}
+    }
+  },
+  "reviewRecordButton": "Record as completed",
+  "@reviewRecordButton": {
+    "description": "Records this occurrence as completed without changing the future definition."
+  },
+  "reviewUndoButton": "Undo completion",
+  "@reviewUndoButton": {
+    "description": "Returns this occurrence to not completed."
+  },
+  "reviewEditDefinition": "Edit the future definition",
+  "@reviewEditDefinition": {
+    "description": "Opens the editor for upcoming occurrences, not this past record."
+  },
+  "reviewClose": "Close",
+  "@reviewClose": {
+    "description": "Closes the occurrence review sheet."
+  },
+  "reviewOccurrenceBadge": "Record for {date}",
+  "@reviewOccurrenceBadge": {
+    "description": "Badge that this sheet is about one day's record.",
+    "placeholders": {
+      "date": {"type": "String"}
+    }
+  },
+  "reviewStatusOpen": "Not recorded yet",
+  "@reviewStatusOpen": {
+    "description": "Gentle status when this occurrence is not completed."
+  },
+  "reviewScheduledTime": "Scheduled time",
+  "@reviewScheduledTime": {
+    "description": "Label for the planned time range of this occurrence."
+  },
+  "reviewTreatment": "How this is treated",
+  "@reviewTreatment": {
+    "description": "Label for the supportive note that there is no penalty."
+  },
+  "reviewNoPenalty": "No penalty",
+  "@reviewNoPenalty": {
+    "description": "States that a missed action has no penalty."
+  },
+  "reviewRecordScopeTitle": "About this day's record",
+  "@reviewRecordScopeTitle": {
+    "description": "Title explaining that the sheet changes one occurrence."
+  },
+  "reviewRecordScopeBody": "This updates only this day's record. Future plans and the action definition stay as they are.",
+  "@reviewRecordScopeBody": {
+    "description": "Explains that recording or undoing does not edit the future definition."
+  },
+  "reviewTimeRange": "{start} – {end}",
+  "@reviewTimeRange": {
+    "description": "Clock range for one occurrence.",
+    "placeholders": {
+      "start": {"type": "String"},
+      "end": {"type": "String"}
+    }
+  },
+  "reviewValueMissing": "—",
+  "@reviewValueMissing": {
+    "description": "Placeholder when a condition has no words or time."
+  },
+  "reviewCommandFailed": "Could not update this record.",
+  "@reviewCommandFailed": {
+    "description": "Shown when recording or undoing an occurrence fails."
+  },
+  "reliefPromptTitle": "Want to make this a little easier?",
+  "@reliefPromptTitle": {
+    "description": "Title of the sheet that offers an easier action after repeated relief."
+  },
+  "reliefPromptBody": "Busy stretches happen. You can adjust this into a form that is easier to keep. Your records stay.",
+  "@reliefPromptBody": {
+    "description": "Body of the relief suggestion sheet. Records are kept."
+  },
+  "reliefPromptPlans": "An easier plan to start from",
+  "@reliefPromptPlans": {
+    "description": "Heading above the unsaved easier-action choices."
+  },
+  "reliefShorterTimeTitle": "Half the time",
+  "@reliefShorterTimeTitle": {
+    "description": "Choice that shortens the planned time range by half."
+  },
+  "reliefShorterTimeBody": "Keep the same start, and shorten the planned length.",
+  "@reliefShorterTimeBody": {
+    "description": "Explains the half-time choice. It is not saved until the editor is saved."
+  },
+  "reliefSlowerPaceTitle": "Once a week",
+  "@reliefSlowerPaceTitle": {
+    "description": "Choice that changes the interval to every 7 days."
+  },
+  "reliefSlowerPaceBody": "Do this less often, on a pace that is easier to keep.",
+  "@reliefSlowerPaceBody": {
+    "description": "Explains the weekly choice. It is not saved until the editor is saved."
+  },
+  "reliefRecommended": "Recommended",
+  "@reliefRecommended": {
+    "description": "Badge on the first easier-action choice."
+  },
+  "reliefReviewSelected": "Review the selected change",
+  "@reliefReviewSelected": {
+    "description": "Opens the editor with the selected unsaved suggestion."
+  },
+  "reliefKeepCurrent": "Keep the current goal",
+  "@reliefKeepCurrent": {
+    "description": "Closes the suggestion sheet without changing the action definition."
+  },
+  "homeTargetMenu": "Menu for {vision}",
+  "@homeTargetMenu": {
+    "description": "Semantic label for the menu on a main target card.",
+    "placeholders": {
+      "vision": {"type": "String"}
+    }
+  },
+  "homeEditTarget": "Edit",
+  "@homeEditTarget": {
+    "description": "Menu item that edits the vision and plan start date."
+  },
+  "homeDeleteTarget": "Delete",
+  "@homeDeleteTarget": {
+    "description": "Menu item that deletes the main target."
+  },
+  "homeEditTitle": "Edit this goal",
+  "@homeEditTitle": {
+    "description": "Title of the dialog that edits a main target."
+  },
+  "homeEditVisionLabel": "What you want to become",
+  "@homeEditVisionLabel": {
+    "description": "Label for the vision field in the main target editor."
+  },
+  "homeEditStartDateLabel": "Plan start date",
+  "@homeEditStartDateLabel": {
+    "description": "Label for the first action's start date."
+  },
+  "homeEditStartDateHelp": "This is the start date of the first action. Later steps keep their own dates.",
+  "@homeEditStartDateHelp": {
+    "description": "Explains that only stage 1's start date changes."
+  },
+  "homeEditSave": "Save",
+  "@homeEditSave": {
+    "description": "Saves the vision and plan start date."
+  },
+  "homeEditFailed": "Could not update this goal.",
+  "@homeEditFailed": {
+    "description": "Shown when saving the vision or plan start date fails."
+  },
+  "homeCancel": "Cancel",
+  "@homeCancel": {
+    "description": "Closes the edit or delete dialog without changing anything."
+  },
+  "homeDeleteTitle": "Delete this goal?",
+  "@homeDeleteTitle": {
+    "description": "Title of the dialog that confirms deleting a main target."
+  },
+  "homeDeleteBody": "\"{vision}\" will be deleted, along with its sub targets, actions, and unfinished sessions.",
+  "@homeDeleteBody": {
+    "description": "Explains what deleting a main target removes.",
+    "placeholders": {
+      "vision": {"type": "String"}
+    }
+  },
+  "homeDeleteConfirm": "Delete",
+  "@homeDeleteConfirm": {
+    "description": "Confirms deletion of the main target."
+  },
+  "homeDeleteFailed": "Could not delete this goal.",
+  "@homeDeleteFailed": {
+    "description": "Shown when deleting a main target fails."
+  },
+  "setupNextScheduledDateLabel": "Next scheduled date",
+  "@setupNextScheduledDateLabel": {
+    "description": "Date label for an action already under way. Changing it pauses and resumes the plan."
+  },
+  "setupDateBeforeToday": "Choose today or a later date.",
+  "@setupDateBeforeToday": {
+    "description": "Shown when a start date or next scheduled date is in the past."
+  },
+  "setupGoalBelowStreak": "Can't be lower than your current streak.",
+  "@setupGoalBelowStreak": {
+    "description": "Shown when the goal streak of a running step is below the current streak."
+  },
+  "actionClosedNotice": "This step is already achieved, so it can't be changed.",
+  "@actionClosedNotice": {
+    "description": "Shown on the action editor when the step is completed and read-only."
+  },
+  "actionGoalReachedTitle": "Reach this goal now?",
+  "@actionGoalReachedTitle": {
+    "description": "Title of the dialog shown when the new goal streak equals the current streak."
+  },
+  "actionGoalReachedSubTarget": "Saving marks this sub target as achieved and starts the next step.",
+  "@actionGoalReachedSubTarget": {
+    "description": "Body of the goal reached dialog for a step toward a sub target."
+  },
+  "actionGoalReachedMainTarget": "Saving marks this main target as achieved.",
+  "@actionGoalReachedMainTarget": {
+    "description": "Body of the goal reached dialog for the final step."
+  },
+  "actionGoalReachedConfirm": "Achieve",
+  "@actionGoalReachedConfirm": {
+    "description": "Confirms saving and achieving the goal."
+  },
+  "actionCancel": "Cancel",
+  "@actionCancel": {
+    "description": "Closes a dialog on the action editor without saving."
+  },
+  "actionShiftFollowing": "Shift later steps too",
+  "@actionShiftFollowing": {
+    "description": "Switch that also moves the start dates of the later steps."
+  },
+  "actionShiftFollowingLater": "Later steps start {days} days later.",
+  "@actionShiftFollowingLater": {
+    "description": "Explains how far the later steps move forward.",
+    "placeholders": {
+      "days": {"type": "int"}
+    }
+  },
+  "actionShiftFollowingEarlier": "Later steps start {days} days earlier.",
+  "@actionShiftFollowingEarlier": {
+    "description": "Explains how far the later steps move back.",
+    "placeholders": {
+      "days": {"type": "int"}
+    }
+  },
+  "homeEditStageClosed": "The first step is already achieved, so its start date can't be changed.",
+  "@homeEditStageClosed": {
+    "description": "Shown on the edit dialog when stage 1 is completed."
+  },
+  "actionPlanTitle": "Set up concrete actions",
+  "actionPlanSubtitle": "Stack small sub targets and reach your big goal step by step.",
+  "actionPlanStepLabel": "Step {number}",
+  "@actionPlanStepLabel": {
+    "description": "Step label on an action plan card.",
+    "placeholders": {
+      "number": {"type": "int"}
+    }
+  },
+  "actionPlanStatusDone": "Set",
+  "actionPlanStatusEditing": "Editing",
+  "actionPlanSubTargetHeading": "Sub target action setup",
+  "actionPlanEditingIntro": "Define a preparation action that becomes your foothold",
+  "actionPlanActionContentLabel": "Concrete action",
+  "actionPlanConditionTypeLabel": "Start condition type",
+  "actionPlanConditionTime": "By time",
+  "actionPlanConditionText": "By text",
+  "actionPlanVisionToggle": "Add who you aim to be with this sub target",
+  "actionPlanOptional": "Optional",
+  "actionPlanDeleteSubTarget": "Delete this sub target",
+  "actionPlanVisionHint": "e.g. Become someone who gets moving right after waking up",
+  "actionPlanAddSubTarget": "Add a sub target",
+  "actionPlanFinalBadge": "Final step",
+  "actionPlanFinalEyebrow": "Essential goal",
+  "actionPlanFinalHeading": "Main target action setup",
+  "actionPlanFinalIntro": "The main action you finally want to reach",
+  "actionPlanFinalActionLabel": "Main target achievement action",
+  "actionPlanFinish": "Finish setup and start",
+  "reminderChannelName": "Reminders",
+  "@reminderChannelName": {
+    "description": "Android notification channel name for action reminders."
+  },
+  "reminderChannelDescription": "A nudge before the next action.",
+  "@reminderChannelDescription": {
+    "description": "Android notification channel description for action reminders."
+  },
+  "reminderStartAction": "Start",
+  "@reminderStartAction": {
+    "description": "Notification action that opens the running action."
+  },
+  "reminderCompleteAction": "Complete",
+  "@reminderCompleteAction": {
+    "description": "Notification action that records the action as done."
+  }
+}

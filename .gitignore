@@ -1,0 +1,5 @@
+# エディタ・ツールのデバッグログ
+.cursor/*.log
+
+# draw.io の自動バックアップ
+*.drawio.bkp
