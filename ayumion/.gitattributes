@@ -1,0 +1,4 @@
+# Flutter が LF で再生成するファイルは、チェックアウト時も LF に固定する。
+# core.autocrlf=true の環境で、再生成のたびに差分が出るのを防ぐ。
+macos/Flutter/GeneratedPluginRegistrant.swift text eol=lf
+**/flutter/generated_plugin* text eol=lf
